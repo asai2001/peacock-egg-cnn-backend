@@ -1,0 +1,68 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+
+# === Virtual Environment ===
+venv/
+env/
+ENV/
+.venv/
+
+# === Dataset (LARGE - 2.1 GB) ===
+dataset/
+data/
+raw/
+
+# === Model Files (LARGE - >100MB ditolak GitHub) ===
+models/
+src/models/
+*.h5
+*.tflite
+*.keras
+*.ckpt
+*.pb
+saved_model/
+tfjs_model/
+*.weights.*
+
+# === Training Output ===
+output/
+src/output/
+*.png
+*.jpg
+*.jpeg
+
+# === Logs ===
+*.log
+logs/
+
+# === Environment & Secrets ===
+.env
+.env.*
+!.env.example
+
+# === Jupyter ===
+.ipynb_checkpoints/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+nul
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+
+# === Web (beda concern - gunakan repo web terpisah) ===
+web/
+
+# === Artifact / Sampah ===
+=*
+test_predictions.py
+check_classes.py
